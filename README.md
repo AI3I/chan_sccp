@@ -40,10 +40,11 @@ brought up to date for Asterisk 20 through 24.
 | 21 | Supported |
 | 22 (LTS) | Supported; the version this fork is developed and tested on |
 | 23 | Supported |
-| 24 (LTS) | Supported |
+| 24 (LTS) | Supported; build-checked against the released 24.0.0 headers |
 | 19 and older | Not supported; `configure` refuses them |
 
-Every version is built and tested in CI.
+Every version is built and tested in CI. The Asterisk 24 jobs use the 24.0.0
+release tag; the 20–23 jobs use their maintained branches.
 
 ## Quick start
 

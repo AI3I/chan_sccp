@@ -1,6 +1,6 @@
 # Project status
 
-Updated 2026-10-10 for 5.0.0 (unreleased).
+Updated 2026-11-27 for 5.0.0.
 
 This fork continues [chan-sccp/chan-sccp](https://github.com/chan-sccp/chan-sccp)
 for Asterisk 20 to 24. The 5.0 cleanup is finished in code:
@@ -21,6 +21,11 @@ The working log of the cleanup is kept in [history/](history/).
   against Asterisk 20, 21, 22, 23 and 24, runs `make check` and sanitizer
   tests, and builds from a source archive. Local builds with `-Wall
   -Wformat=2`, with and without `--disable-debug`, produce no warnings.
+  On 2026-11-27, the [full matrix](https://github.com/AI3I/chan_sccp/actions/runs/46029639026)
+  passed with Asterisk 24 pinned to its released 24.0.0 tag, including the
+  optional-feature bootstrap build. [CodeQL](https://github.com/AI3I/chan_sccp/actions/runs/46029639021)
+  passed too. This validates compilation and the project checks against
+  release headers; no Asterisk 24 handset call has been run.
 - **Static analysis:** CodeQL on every push. GCC `-fanalyzer` findings
   that remain were reviewed and are false positives: the out-of-bounds
   argument reads in the AMI wrapper are guarded by `argc`.
